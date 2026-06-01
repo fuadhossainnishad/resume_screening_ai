@@ -1,0 +1,7 @@
+api
+core
+database
+main
+repositories
+schemas
+services
